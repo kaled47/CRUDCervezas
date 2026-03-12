@@ -1,6 +1,6 @@
 ﻿namespace CRUDCervezas
 {
-    partial class Form1
+    partial class frmPrincipal
     {
         /// <summary>
         ///  Required designer variable.
@@ -30,9 +30,9 @@
         {
             dgv_cervezas = new DataGridView();
             gb_Acciones = new GroupBox();
-            btn_agregar = new Button();
+            btn_eliminar = new Button();
             btn_modificar = new Button();
-            button3 = new Button();
+            btn_agregar = new Button();
             ((System.ComponentModel.ISupportInitialize)dgv_cervezas).BeginInit();
             gb_Acciones.SuspendLayout();
             SuspendLayout();
@@ -48,7 +48,7 @@
             // 
             // gb_Acciones
             // 
-            gb_Acciones.Controls.Add(button3);
+            gb_Acciones.Controls.Add(btn_eliminar);
             gb_Acciones.Controls.Add(btn_modificar);
             gb_Acciones.Controls.Add(btn_agregar);
             gb_Acciones.Location = new Point(395, 13);
@@ -57,6 +57,24 @@
             gb_Acciones.TabIndex = 1;
             gb_Acciones.TabStop = false;
             gb_Acciones.Text = "Acciones";
+            // 
+            // btn_eliminar
+            // 
+            btn_eliminar.Location = new Point(70, 152);
+            btn_eliminar.Name = "btn_eliminar";
+            btn_eliminar.Size = new Size(94, 29);
+            btn_eliminar.TabIndex = 2;
+            btn_eliminar.Text = "Eliminar";
+            btn_eliminar.UseVisualStyleBackColor = true;
+            // 
+            // btn_modificar
+            // 
+            btn_modificar.Location = new Point(70, 86);
+            btn_modificar.Name = "btn_modificar";
+            btn_modificar.Size = new Size(94, 29);
+            btn_modificar.TabIndex = 1;
+            btn_modificar.Text = "Modificar";
+            btn_modificar.UseVisualStyleBackColor = true;
             // 
             // btn_agregar
             // 
@@ -67,33 +85,15 @@
             btn_agregar.Text = "Agregar";
             btn_agregar.UseVisualStyleBackColor = true;
             // 
-            // btn_modificar
-            // 
-            btn_modificar.Location = new Point(70, 61);
-            btn_modificar.Name = "btn_modificar";
-            btn_modificar.Size = new Size(94, 29);
-            btn_modificar.TabIndex = 1;
-            btn_modificar.Text = "Modificar";
-            btn_modificar.UseVisualStyleBackColor = true;
-            // 
-            // button3
-            // 
-            button3.Location = new Point(70, 96);
-            button3.Name = "button3";
-            button3.Size = new Size(94, 29);
-            button3.TabIndex = 2;
-            button3.Text = "button3";
-            button3.UseVisualStyleBackColor = true;
-            // 
-            // Form1
+            // frmPrincipal
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(638, 208);
             Controls.Add(gb_Acciones);
             Controls.Add(dgv_cervezas);
-            Name = "Form1";
-            Text = "Form1";
+            Name = "frmPrincipal";
+            Text = "CRUD Cervezas";
             ((System.ComponentModel.ISupportInitialize)dgv_cervezas).EndInit();
             gb_Acciones.ResumeLayout(false);
             ResumeLayout(false);
@@ -103,7 +103,7 @@
 
         private DataGridView dgv_cervezas;
         private GroupBox gb_Acciones;
-        private Button button3;
+        private Button btn_eliminar;
         private Button btn_modificar;
         private Button btn_agregar;
     }
